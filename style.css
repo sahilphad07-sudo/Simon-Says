@@ -1,0 +1,34 @@
+body{
+  text-align: center;
+}
+.btn-container{
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+.btn{
+  margin: 1.5rem;
+  height: 200px;
+  width: 200px;
+  border: 5px solid black;
+  border-radius: 15%;
+}
+.red{
+  background-color: #FF4C4C;
+}
+.green{
+  background-color: #4CFF4C;
+}
+.blue{
+  background-color: #4C4CFF;
+}
+.yellow{
+  background-color: #FFFF4C ;
+}
+.gameflash{
+  background-color: whitesmoke;
+}
+.userflash{
+  background-color: green;
+}
